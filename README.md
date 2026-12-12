@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Parameshwari! 👋
 
-<!--
-**Parameshwari-dev/Parameshwari-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BCA Final Year Student
 
-Here are some ideas to get you started:
+💻 Aspiring Network Engineer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### About Me
+- 🌱 Currently learning Networking Fundamentals.
+- 🐍 Learning Python.
+- 🌐 Basic knowledge of HTML.
+- 🖥️ Experience in creating websites using WordPress.
+- 🚀 Interested in technology and IT careers.
+
+### Skills
+- HTML
+- Python (Learning)
+- WordPress
+- Networking Fundamentals (Learning)
+
+### Career Goal
+To build a successful career in the IT industry and continuously improve my technical skills.
+
+Thanks for visiting my profile! 😊
